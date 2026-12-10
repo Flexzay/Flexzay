@@ -1,6 +1,6 @@
 # Hola, soy Ricardo Rivera 👋
 
-Desarrollador **Frontend y Mobile** de Villavicencio, Colombia. Desde julio de 2025 trabajo en [Adris Software Developers](https://github.com/Adris-Software-developers), donde desarrollé de principio a fin la app móvil de **DigiAgro** (agrotecnología) con React Native y Expo, y participé en su frontend web con React. Hoy también trabajo con Kotlin Multiplatform.
+Desarrollador **Frontend y Mobile** de Villavicencio, Colombia. Desde julio de 2025 trabajo en [Adris Software Developers](https://github.com/Adris-Software-developers), donde desarrollé de principio a fin la app móvil de **DigiAgro** (agrotecnología) con React Native y Expo, y participé en su frontend web con React.
 
 Tecnólogo en Análisis y Desarrollo de Software (SENA) y estudiante de Ingeniería de Sistemas en la Universidad Cooperativa de Colombia.
 
@@ -15,7 +15,6 @@ Tecnólogo en Análisis y Desarrollo de Software (SENA) y estudiante de Ingenier
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 
 **Backend y herramientas**
 
