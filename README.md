@@ -1,6 +1,6 @@
 # Hola, soy Ricardo Rivera 👋
 
-Desarrollador **Frontend y Mobile** de Villavicencio, Colombia. Desde julio de 2025 trabajo en [Adris Software Developers](https://github.com/Adris-Software-developers), donde desarrollé de principio a fin la app móvil de **DigiAgro** (agrotecnología) con React Native y Expo, y participé en su frontend web con React.
+Desarrollador **Frontend y Mobile** de Villavicencio, Colombia. Desde julio de 2025 trabajo en [Adris Software Developers](https://github.com/Adris-Software-developers), donde desarrollé de principio a fin una app móvil del sector agrotecnológico con React Native y Expo, y participé en el desarrollo del frontend web con React.
 
 Tecnólogo en Análisis y Desarrollo de Software (SENA) y estudiante de Ingeniería de Sistemas en la Universidad Cooperativa de Colombia.
 
